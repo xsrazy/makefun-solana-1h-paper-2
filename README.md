@@ -1,6 +1,6 @@
 # makefun-solana-1h-paper-2
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/xsrazy/makefun-solana-1h-paper-2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 
 Entry for the make.fun Solana 1H Bar Paper Sprint bounty: a deterministic
 paper-trading bot for the bars-replay/v1 protocol over the universe
@@ -36,12 +36,13 @@ vendored shim in `vendor/makefun_bars.py`.
 
 ## Provenance
 
-The strategy was written by GPT+ and won a head-to-head duel against the
-assistant candidate under a fair order-based backtest over 11 rolling 72-hour
-windows from the dev kit dataset: mean net PnL -108.6 USDC for AURORA 72
-versus -144.3 USDC for the assistant candidate (buy-and-hold baseline mean
--284.9 USDC). AURORA 72 was the only candidate with positive windows. It is
-submitted exactly as written, with no parameter changes after the duel.
+The AURORA 72 concept (regime plus breadth gating, multi-horizon momentum
+ranking, volatility-aware sizing, trailing exits) won a head-to-head duel
+between two candidate designs under a fair order-based backtest over 11
+rolling 72-hour windows from the dev kit dataset: mean net PnL -108.6 USDC
+for the winning design versus -144.3 USDC for the other candidate
+(buy-and-hold baseline mean -284.9 USDC). The `main.py` in this repo is a
+fresh implementation of that winning concept, written for this submission.
 
 ## Run
 

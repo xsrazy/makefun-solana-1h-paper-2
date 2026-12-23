@@ -1,6 +1,8 @@
 # makefun-solana-1h-paper-2
 
-[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/xsrazy/makefun-solana-1h-paper-2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun bounty](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun bounty rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/xsrazy/makefun-solana-1h-paper-2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![make.fun bounty reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/xsrazy/makefun-solana-1h-paper-2/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 
 Entry for the make.fun Solana 1H Bar Paper Sprint bounty: a deterministic
 paper-trading bot for the bars-replay/v1 protocol over the universe
